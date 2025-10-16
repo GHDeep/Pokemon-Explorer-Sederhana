@@ -1,0 +1,9 @@
+/* Ensure full-bleed background and predictable sizing */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
