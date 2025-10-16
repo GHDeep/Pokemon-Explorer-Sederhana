@@ -8,10 +8,10 @@ export default function App() {
       <div
         style={{
           margin: 0,
-          padding: "20px",
+          padding: "10px",
           textAlign: "center",
           backgroundColor: "#20dd95ff",
-          minHeight: "100vh",
+          minHeight: "90vh",
         }}
       >
         <h1>🔍 Pokémon Explorer</h1>

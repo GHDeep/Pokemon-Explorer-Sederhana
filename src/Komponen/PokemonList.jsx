@@ -67,7 +67,7 @@ export default function PokemonList() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          height: "80vh",
+          height: "100vh",
         }}
       >
         <div
@@ -182,49 +182,65 @@ export default function PokemonList() {
           style={{
             marginTop: "25px",
             display: "flex",
-            justifyContent: "center",
-            gap: "10px",
+            flexDirection: "column",
             alignItems: "center",
+            gap: "8px",
           }}
         >
-          <button
-            onClick={prevPage}
-            disabled={currentPage === 0}
+          <div
             style={{
-              padding: "8px 16px",
-              borderRadius: "8px",
-              border: "none",
-              backgroundColor: currentPage === 0 ? "#ccc" : "#042a94ff",
-              color: "white",
-              cursor: currentPage === 0 ? "not-allowed" : "pointer",
+              display: "flex",
+              justifyContent: "center",
+              gap: "10px",
+              alignItems: "center",
             }}
           >
-            Previous
-          </button>
+            <button
+              onClick={prevPage}
+              disabled={currentPage === 0}
+              style={{
+                padding: "8px 16px",
+                borderRadius: "8px",
+                border: "none",
+                backgroundColor: currentPage === 0 ? "#ccc" : "#042a94ff",
+                color: "white",
+                cursor: currentPage === 0 ? "not-allowed" : "pointer",
+              }}
+            >
+              Previous
+            </button>
 
-          <span style={{ color: "#030303d5" }}>
-            Halaman {currentPage + 1} dari {totalPages}
-          </span>
+            <span style={{ color: "#030303d5" }}>
+              Halaman {currentPage + 1} dari {totalPages}
+            </span>
 
-          <button
-            onClick={nextPage}
-            disabled={currentPage === totalPages - 1}
-            style={{
-              padding: "8px 16px",
-              borderRadius: "8px",
-              border: "none",
-              backgroundColor:
-                currentPage === totalPages - 1 ? "#ccc" : "#042a94ff",
-              color: "white",
-              cursor:
-                currentPage === totalPages - 1 ? "not-allowed" : "pointer",
-            }}
-          >
-            Next
-          </button>
+            <button
+              onClick={nextPage}
+              disabled={currentPage === totalPages - 1}
+              style={{
+                padding: "8px 16px",
+                borderRadius: "8px",
+                border: "none",
+                backgroundColor:
+                  currentPage === totalPages - 1 ? "#ccc" : "#042a94ff",
+                color: "white",
+                cursor:
+                  currentPage === totalPages - 1 ? "not-allowed" : "pointer",
+              }}
+            >
+              Next
+            </button>
+          </div>
+
+          <div style={{ fontSize: "12px", color: "#063b2f", opacity: 0.9 }}>
+            © 2025-Oct · Pradipta Triatmaja Purwa Nugraha · Data oleh
+            {" "}
+            <a href="https://pokeapi.co/" target="_blank" rel="noreferrer" style={{ color: "inherit" }}>
+              PokeAPI
+            </a>
+          </div>
         </div>
       )}
     </div>
   );
 }
-
